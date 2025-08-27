@@ -1,0 +1,19 @@
+/*Tabela produtos
+ * código de produto
+ * Nome do produto 
+ * Embalagem
+ * Tamanho
+ * Sabor
+ * Preço de lista
+ */
+
+CREATE TABLE [TABELA DE PRODUTOS](
+
+[CODIGO DO PRODUTO] [VARCHAR] (20) NOT NULL PRIMARY KEY,
+[NOME DO PRODUTO] [VARCHAR] (50),
+[EMBALAGEM] [VARCHAR] (50),
+[TAMANHO] [VARCHAR] (50),
+[SABOR] [VARCHAR] (50),
+[PRECO DE LISTA] [SMALLMONEY]
+
+);
